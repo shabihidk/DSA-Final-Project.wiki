@@ -1,5 +1,5 @@
 
-# # # **Maze Solving Project**
+#  **Maze Solving Project**
 
 ## **Overview**
 
