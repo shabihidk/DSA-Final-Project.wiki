@@ -73,22 +73,25 @@ This update marks a significant improvement in the **Maze Game**. Originally, th
 1. **Start Screen:**
    - A welcome screen with the title and a prompt to begin the game.
    
-   ![Start Screen](link-to-image)
+![image](https://github.com/user-attachments/assets/5b8d0e4e-2284-424d-997e-f5c208e611c7)
+
+   
 
 2. **Maze Gameplay:**
    - The player navigating through the maze.
    
-   ![Gameplay](link-to-image)
+![image](https://github.com/user-attachments/assets/82609a62-bce1-42f2-81f3-3a1a950cecb7)
+
 
 3. **Win Screen:**
    - A screen displaying "YOU WON!" along with the timer and a prompt for entering the player's name.
    
-   ![Win Screen](link-to-image)
+![image](https://github.com/user-attachments/assets/f1e36234-edf4-475a-9c1a-1161260a43bb)
 
 4. **Leaderboard:**
    - A leaderboard showing the top players and their completion times.
    
-   ![Leaderboard](link-to-image)
+![image](https://github.com/user-attachments/assets/6f2763db-4aa0-45f6-97e9-649959dde0b6)
 
 ---
 
