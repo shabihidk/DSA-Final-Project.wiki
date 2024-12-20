@@ -3,7 +3,7 @@
 
 ## **Overview**
 
-This project implements a basic **maze-solving algorithm** using **Depth-First Search (DFS)**, serving as a prototype for a larger project. The goal of this project is to develop an efficient maze-solving system using advanced algorithms like **A* Search** and compare them with other algorithms such as **Breadth-First Search (BFS)** and **Dijkstra’s Algorithm**.
+This project implements a basic **maze-solving algorithm** using **Depth-First Search (DFS)**, serving as a prototype for a larger project. The goal of this project is to develop an efficient maze-solving system using advanced algorithms like **A* Search**.
 
 ## Features
 - **Basic Maze Solver**: The initial implementation uses **DFS** to find a path through a simple maze.
@@ -12,13 +12,10 @@ This project implements a basic **maze-solving algorithm** using **Depth-First S
   - `5` = Blocked space
   - `4` = Start position
   - `9` = Exit position
-- **Pathfinding**: The DFS algorithm explores neighboring cells in all four cardinal directions (up, down, left, right).
 
 ## Future Development
 - **A* Search Integration**: Implement the **A* algorithm** for optimal pathfinding. A* will use both the **g-cost** (distance from the start) and the **h-cost** (heuristic estimate to the goal) to efficiently navigate the maze.
 - **Enhanced Maze Structures**: Support for larger, more complex mazes, dynamic maze generation, and multiple exit points.
-- **Visualization**: A graphical representation of the maze and pathfinding process to help visualize how the algorithms work.
-- **Additional Algorithms**: Comparison of different pathfinding algorithms like **BFS**, **Greedy Search**, and **Dijkstra's Algorithm** for performance and efficiency analysis.
 
 ## Getting Started
 To get started with the project:
